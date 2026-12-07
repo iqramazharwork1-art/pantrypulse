@@ -1,0 +1,6 @@
+{
+  "name": "PantryPulse — Global Smart Recipe & Diet Planner",
+  "description": "Fridge Mein Kya Hai? • Global Kitchen AI - Global smart recipe and diet planner with multi-language support, cuisine regions, and macro breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

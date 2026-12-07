@@ -1,0 +1,21 @@
+{
+  "name": "PantryPulse — Global Smart Recipe & Diet Planner",
+  "short_name": "PantryPulse",
+  "description": "Fridge Mein Kya Hai? • Global Kitchen AI - Cook anything you crave from pantry to plate.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#7C3AED",
+  "icons": [
+    {
+      "src": "/src/assets/images/chef_hero_bowl_1796581563384.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/src/assets/images/chef_hero_bowl_1796581563384.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
